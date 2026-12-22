@@ -1,0 +1,396 @@
+{
+ "elements": [
+  {
+   "category": "paragraph",
+   "page": 1,
+   "content": {
+    "markdown": "일반"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 1,
+   "content": {
+    "markdown": "법인카드 사용 지침"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 1,
+   "content": {
+    "markdown": "v1.4"
+   }
+  },
+  {
+   "category": "table",
+   "page": 1,
+   "content": {
+    "markdown": "| 문서번호 | DOC-FI-009 |\n| --- | --- |\n| 시행일 | 2025-04-01 |\n"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 1,
+   "content": {
+    "markdown": "소관부서 인사총무팀"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 1,
+   "content": {
+    "markdown": "문서책임자 인사총무팀장"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 1,
+   "content": {
+    "markdown": "이 문서는 사내 임직원에 한하여 열람할 수 있다."
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 2,
+   "content": {
+    "markdown": "# 제·개정 이력"
+   }
+  },
+  {
+   "category": "table",
+   "page": 2,
+   "content": {
+    "markdown": "| 버전 | 구분 | 시행일 | 주요 내용 | 작성 | 검토 | 승인 |\n| --- | --- | --- | --- | --- | --- | --- |\n| v1.4 | 개정 | 2025-04-01 | 1 회 결제 한도 100 만원으 로 조정 · 심야 사용 승인 절차 신설 | 김지원 | 박성호 | 본부장 |\n| v1.3 | 개정 | 2023-07-01 | 증빙 제출 기한 단축 | 김지원 | 박성호 | 본부장 |\n| v1.0 | 제정 | 2021-02-01 | 최초 제정 | 이한별 | — | 본부장 |\n"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 2,
+   "content": {
+    "markdown": "이 표는 문서관리규정 제 9 조에 따라 관리한다."
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 3,
+   "content": {
+    "markdown": "# 목차"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 3,
+   "content": {
+    "markdown": "제 1 장 총칙"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 3,
+   "content": {
+    "markdown": "제 1 조(목적)\n제 2 조(적용 범위)\n제 3 조(발급)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 3,
+   "content": {
+    "markdown": "제 2 장 사용"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 3,
+   "content": {
+    "markdown": "제 4 조(사용 범위)\n제 7 조(사용 제한)\n제 9 조(사용 한도)\n제 10 조(분할 결제 금지)\n제 11 조(출장 중 사용)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 3,
+   "content": {
+    "markdown": "제 3 장 증빙과 관리"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 3,
+   "content": {
+    "markdown": "제 12 조(증빙 제출)\n제 13 조(미제출)\n제 14 조(분실)\n제 15 조(부정 사용)\n제 16 조(점검)\n제 17 조(위임)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 3,
+   "content": {
+    "markdown": "[별표 1] 사용 가능 항목 (제 4 조제 3 항 관련)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 4,
+   "content": {
+    "markdown": "제 1 장 총칙"
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 4,
+   "content": {
+    "markdown": "# 제 1 조(목적)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 4,
+   "content": {
+    "markdown": "이 지침은 법인카드의 발급·사용·관리 및 증빙에 관한 사항을 정함으로써 경비 집행의\n투명성을 확보함을 목적으로 한다."
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 4,
+   "content": {
+    "markdown": "# 제 2 조(적용 범위)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 4,
+   "content": {
+    "markdown": "이 지침은 회사가 발급한 모든 법인카드에 적용한다."
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 4,
+   "content": {
+    "markdown": "# 제 3 조(발급)"
+   }
+  },
+  {
+   "category": "list",
+   "page": 4,
+   "content": {
+    "markdown": "- ① 법인카드는 부서 단위로 발급함을 원칙으로 한다.\n- ② 개인 명의 법인카드는 팀장 이상에게 발급할 수 있다.\n- ③ 발급 신청은 인사총무팀을 거쳐 본부장이 승인한다.\n"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 4,
+   "content": {
+    "markdown": "제 2 장 사용"
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 4,
+   "content": {
+    "markdown": "# 제 4 조(사용 범위)"
+   }
+  },
+  {
+   "category": "list",
+   "page": 4,
+   "content": {
+    "markdown": "- ① 법인카드는 업무 수행에 직접 필요한 경비의 결제에만 사용한다.\n- ② 개인적 용도의 사용을 금지한다.\n- ③ 사용 가능 항목은 [별표 1]에 따른다.\n"
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 4,
+   "content": {
+    "markdown": "# 제 7 조(사용 제한)"
+   }
+  },
+  {
+   "category": "list",
+   "page": 4,
+   "content": {
+    "markdown": "- ① 심야(23 시 이후) 및 휴일 사용은 사전 승인을 받아야 한다.\n- ② 다음 각 호의 업소에서는 사용할 수 없다.\n"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 4,
+   "content": {
+    "markdown": "1. 주류 판매를 주된 업으로 하는 업소\n2. 유흥·사행성 업소\n3. 귀금속, 골프장 등 사적 성격의 업소"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 4,
+   "content": {
+    "markdown": "③ 현금서비스와 카드론은 이용할 수 없다."
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 4,
+   "content": {
+    "markdown": "제 9 조(사용 한도)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 4,
+   "content": {
+    "markdown": "① 1 회 결제 한도는 1,000,000 원으로 한다."
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 5,
+   "content": {
+    "markdown": "② 월 한도는 5,000,000 원으로 한다.\n③ 한도를 초과하는 지출이 필요한 경우에는 본부장의 사전 승인을 받아 한도를 임시로\n상향할 수 있다."
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 5,
+   "content": {
+    "markdown": "# 제 10 조(분할 결제 금지)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 5,
+   "content": {
+    "markdown": "한도 회피를 목적으로 동일 거래를 분할하여 결제할 수 없다."
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 5,
+   "content": {
+    "markdown": "# 제 11 조(출장 중 사용)"
+   }
+  },
+  {
+   "category": "list",
+   "page": 5,
+   "content": {
+    "markdown": "- ① 출장 중 지출은 법인카드 사용을 원칙으로 한다.\n- ② 법인카드로 결제한 항목은 「국내출장 여비 규정」에 따른 여비 정산 시 중복하여\n- 청구할 수 없다.\n"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 5,
+   "content": {
+    "markdown": "제 3 장 증빙과 관리"
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 5,
+   "content": {
+    "markdown": "# 제 12 조(증빙 제출)"
+   }
+  },
+  {
+   "category": "list",
+   "page": 5,
+   "content": {
+    "markdown": "- ① 사용일이 속한 달의 다음 달 5 일까지 증빙을 제출하여야 한다.\n- ② 증빙에는 매출전표와 사용 목적, 참석자를 적어야 한다.\n- ③ 접대성 경비는 상대방의 소속과 인원을 적어야 한다.\n"
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 5,
+   "content": {
+    "markdown": "# 제 13 조(미제출)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 5,
+   "content": {
+    "markdown": "① 증빙을 제출하지 아니한 경우 인사총무팀은 1 회 이상 독촉한다.\n② 그 후에도 제출하지 아니하면 해당 금액을 급여에서 공제하고 카드 사용을 정지할 수\n있다."
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 5,
+   "content": {
+    "markdown": "# 제 14 조(분실)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 5,
+   "content": {
+    "markdown": "법인카드를 분실한 경우 즉시 카드사에 신고하고 인사총무팀에 알려야 한다."
+   }
+  },
+  {
+   "category": "heading1",
+   "page": 5,
+   "content": {
+    "markdown": "# 제 15 조(부정 사용)"
+   }
+  },
+  {
+   "category": "list",
+   "page": 5,
+   "content": {
+    "markdown": "- ① 개인적 용도로 사용한 경우 해당 금액을 즉시 반환하여야 한다.\n- ② 「징계 규정」에 따라 징계할 수 있다.\n"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 5,
+   "content": {
+    "markdown": "제 16 조(점검)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 6,
+   "content": {
+    "markdown": "인사총무팀은 분기 1 회 사용 내역을 점검하고 결과를 본부장에게 보고한다."
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 6,
+   "content": {
+    "markdown": "제 17 조(위임)"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 6,
+   "content": {
+    "markdown": "이 지침의 시행에 필요한 세부 사항은 인사총무팀장이 따로 정한다."
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 6,
+   "content": {
+    "markdown": "부칙"
+   }
+  },
+  {
+   "category": "paragraph",
+   "page": 6,
+   "content": {
+    "markdown": "제 1 조(시행일) 이 지침은 2025 년 4 월 1 일부터 시행한다."
+   }
+  },
+  {
+   "category": "caption",
+   "page": 7,
+   "content": {
+    "markdown": "[별표 1] 사용 가능 항목 (제 4 조제 3 항 관련)"
+   }
+  },
+  {
+   "category": "table",
+   "page": 7,
+   "content": {
+    "markdown": "| 구분 | 항목 | 사용 가능 | 증빙 추가 사항 |\n| --- | --- | --- | --- |\n| 출장 | 교통비, 숙박비, 식비 | 가능 | 출장 신청서 번호 |\n| 업무 추진 | 회의 식대, 다과 | 가능 | 참석자 명단 |\n| 접대 | 고객 응대 식대 | 가능 | 상대 소속·인원 |\n| 소모품 | 사무용품, 도서 | 가능 | — |\n| 교육 | 교육비, 세미나 참가비 | 가능 | 교육 신청서 |\n| 개인 용도 | 개인 식대, 생필품 | 불가 | — |\n| 주류·유흥 | 주점, 유흥업소 | 불가 | — |\n"
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+:root {
+
+  --ag-bg:        #F6F8F7;
+  --ag-surface:   #FFFFFF;
+  --ag-sb:        #EEF3F1;
+  --ag-sb-ink:    #3A4A47;
+
+  --ag-ink:       #14201E;
+  --ag-muted:     #66766F;
+
+  --ag-line:      #DCE4E1;
+  --ag-line-2:    #C6D2CE;
+
+  --ag-accent:      #0E6E62;
+  --ag-accent-soft: #E0EFEB;
+  --ag-accent-ink:  #0A544A;
+
+  --ag-ok:        #2C6E45;   --ag-ok-soft:   #E2F0E7;
+  --ag-wait:      #9B5E0B;   --ag-wait-soft: #F7ECD9;
+  --ag-no:        #9E2B2B;   --ag-no-soft:   #F8E5E4;
+
+  --ag-radius:    4px;
+  --ag-radius-sm: 3px;
+
+  --ag-s1: 4px;  --ag-s2: 9px;  --ag-s3: 16px;
+  --ag-s4: 22px; --ag-s5: 32px; --ag-s6: 46px;
+
+  --ag-row-y: 13px;
+  --ag-row-x: 14px;
+
+  --ag-fs-xs: 12.5px;  --ag-fs-sm: 14px;   --ag-fs-md: 15px;
+  --ag-fs-lg: 17.5px;  --ag-fs-xl: 21.5px; --ag-fs-2xl: 27px;
+
+  --ag-lh: 1.8;
+
+  --ag-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+}

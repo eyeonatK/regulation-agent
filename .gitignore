@@ -1,0 +1,62 @@
+# ── 비밀 정보 — 절대 올리지 않습니다 ─────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# ── 가상환경 ──────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── 파이썬이 만드는 파일 ───────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── 모델 — 수 GB 라 저장소에 넣지 않습니다(프로젝트 옆 models/ 에 둡니다) ──
+/models/            # 루트의 ML 모델 폴더만 (backend/app/models 는 코드라서 제외되면 안 됨)
+*.safetensors
+*.bin
+*.onnx
+
+# ── 업로드 문서 — 시드 문서 8개만 올리고, 화면에서 올린 파일은 올리지 않습니다 ──
+uploads/*
+!uploads/.gitkeep
+!uploads/DOC-HR-002_v3.1.pdf
+!uploads/DOC-HR-014_v1.1.docx
+!uploads/DOC-HR-014_v2.0.docx
+!uploads/DOC-HR-021_v1.2.docx
+!uploads/DOC-PM-005_v2.0.pdf
+!uploads/DOC-PU-007_v4.0.pdf
+!uploads/DOC-SE-003_v2.2.pdf
+!uploads/DOC-SE-011_v1.0.docx
+
+# ── 실행하면 생기는 결과물 ─────────────────────────────────
+evals/reports/*
+!evals/reports/.gitkeep
+*.db
+*.sqlite3
+*.log
+logs/
+backup_*.sql
+
+# ── 개인 연습 파일 ──────────────────────────────────────
+sandbox/
+
+# ── 에디터 · 운영체제 ────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── 개인 공부/분석 작업 공간 ──
+study/

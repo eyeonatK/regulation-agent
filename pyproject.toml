@@ -1,0 +1,6 @@
+# [tool.pytest.ini_options] 는 TOML 의 '테이블 헤더' 다.
+# 대괄호 한 줄 아래에 오는 설정들이 그 도구(pytest)의 것이라는 표시이고,
+# pyproject.toml 하나에 여러 도구의 설정이 각자 테이블로 들어간다.
+[tool.pytest.ini_options]
+pythonpath = ["backend"]        # pytest 가 backend/ 를 모듈 찾는 시작점으로 삼게 한다
+testpaths  = ["backend/tests"]  # 인자 없이 pytest 만 쳤을 때 여기를 뒤진다
